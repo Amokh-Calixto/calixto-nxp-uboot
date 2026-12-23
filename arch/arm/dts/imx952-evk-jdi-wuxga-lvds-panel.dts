@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Copyright 2025-2026 NXP
+ */
+
+#include "imx952-evk.dts"
+#include "imx952-evk-u-boot.dtsi"
+#include "imx952-evk-jdi-wuxga-lvds-panel.dtsi"
